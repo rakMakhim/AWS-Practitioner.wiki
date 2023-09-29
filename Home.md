@@ -22,4 +22,26 @@
 - control over private infrastructure
 - Flexibility and cost-effective of the public cloud
 
+## The five characteristics of cloud computing
+- on-demand self service
+- broad network access
+- multi-tenancy and resource pooling
+- rapid elasticity and scalability
+- measured service
+
+## Six advantages of cloud computing
+- trade capital expense for operating expense
+- benefit from massive economies of scale
+- stop guessing capacity
+- increase speed and agility
+- stop spending money running and maintaining data centres
+- go global in minutes
+
+## Problems solved by Cloud
+- flexibility
+- cost effective
+- scalability 
+- elasticity
+- high-availability and fault-tolerance 
+- agility
 
