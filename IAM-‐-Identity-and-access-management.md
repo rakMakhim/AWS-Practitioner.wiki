@@ -80,3 +80,25 @@
 - use roles for giving permissions to aws services
 - access keys for cli/sdk
 - audit permissions - IAM credentials report & IAM access advisor
+
+## Shared Responsibility Model for IAM
+**AWS**
+- infrastructure (global network security)
+- configuration and vulnerability analysis
+- compliance validation
+
+**Users**  
+- users, groups, roles, policies management and monitoring
+- key rotations
+- analyse access patterns and review permissions
+
+## IAM Summary
+- users - mapped to a physical user, has a password for AWS console
+- groups - contains users only
+- policies - JSON document that outlines permissions for user or groups
+- roles - for EC2 instances or AWS services
+- security - MFA + password policy
+- AWS CLI - manage AWS services using the command-line
+- AWS SDK - manage your AWS services using a programming language
+- Access keys - access AWS using the CLI or SDK
+- Audit - IAM credentials report & IAM access advisor
