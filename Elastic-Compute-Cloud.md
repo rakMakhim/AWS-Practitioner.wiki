@@ -163,3 +163,13 @@
 | Windows <10 |    | ✔️  |         ✔️               |
 | Windows >=10 | ✔️ | ✔️ |           ✔️             |
 
+## EC2 Instances Purchasing Options
+- On Demand Instances - short workload, predictable pricing, pay by second
+- Reserved (1 & 3 Years)
+  - long workloads
+  - Convertible Reserved Instances - long workloads with flexible instances
+- Sharing plan (1 & 3 Years) - committed to and amount of usage, long workloads
+- Spot instances - short workloads, cheap, can lose instances (less reliable)
+- Dedicated Hosts - book an entire server, control instance placement
+- Dedicated Instances - no other customer will share your hardware
+- Capacity Reservations - reserve capacity in a specific AZ for any duration 
