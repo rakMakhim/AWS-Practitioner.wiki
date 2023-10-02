@@ -12,18 +12,18 @@ AMI- Amazon Machine Image
 EFS - Elastic File System  
 EFS-IA - Elastic File System Infrequent Access  
 Amazon FS - File Share  
-ELB - Elastic Load Balancer
-ASG - Auto Scaling Group
-gRPC - Remote Procedure Calls
-TCP - Transmission Control Protocol
-UDP - User Datagram Protocol  
+ELB - Elastic Load Balancer  
+ASG - Auto Scaling Group  
+gRPC - Remote Procedure Calls  
+TCP - Transmission Control Protocol  
+UDP - User Datagram Protocol    
 Snow Family - Import data, Physical device  
 ops Hub - Desktop application to manage snow family device  
-Storage Gateway - Hybrid solution to extend on-premise storage to S3
-RDS - Relational Database Service
-DAX - DynamoDB Accelerator
-OLAP - Online analytical processing (analytics and data warehousing)
-BI - Business intelligence
+Storage Gateway - Hybrid solution to extend on-premise storage to S3  
+RDS - Relational Database Service  
+DAX - DynamoDB Accelerator  
+OLAP - Online analytical processing (analytics and data warehousing)  
+BI - Business intelligence  
 EMR - Elastic MapReduce  
 QCDB - Quantum Ledger Database  
-ECS - Elastic Container Service
+ECS - Elastic Container Service  
