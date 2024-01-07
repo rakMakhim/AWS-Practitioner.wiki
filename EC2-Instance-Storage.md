@@ -6,3 +6,7 @@
 * They are bound to a specific availability zone.
 
 # EBS Volume
+
+* It's a network drive (i.e. not a physical drive)
+* * Uses the network to communicate the instance, which means there might be a bit of latency
+**
